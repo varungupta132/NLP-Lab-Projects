@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transformers
+sentence-transformers
+pdf2image
+pytesseract
+faiss-cpu
+python-dotenv
+streamlit
+python-multipart
+unstructured
+unstructured[pdf]
+nltk
+Pillow
+openai-whisper
+python-magic
